@@ -1,0 +1,13 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Ikzy&amp;Co Space Hub",
+    "description": "",
+    "home_page_url": "https://t-coz.github.io/spacehub",
+    "feed_url": "https://t-coz.github.io/spacehub/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Trez Coz"
+    },
+    "items": [
+    ]
+}

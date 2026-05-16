@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Ikzy&amp;Co Space Hub</title>
+    <link href="https://t-coz.github.io/spacehub/feed.xml" rel="self" />
+    <link href="https://t-coz.github.io/spacehub" />
+    <updated>1970-01-01T10:00:00+10:00</updated>
+    <author>
+        <name>Trez Coz</name>
+    </author>
+    <id>https://t-coz.github.io/spacehub</id>
+
+</feed>
